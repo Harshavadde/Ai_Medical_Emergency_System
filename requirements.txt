@@ -1,0 +1,16 @@
+fastapi
+uvicorn
+pandas
+numpy
+scikit-learn
+sentence-transformers
+chromadb
+langchain
+langchain-community
+openai
+python-dotenv
+psycopg2
+sqlalchemy
+ollama
+pypdf
+tiktoken

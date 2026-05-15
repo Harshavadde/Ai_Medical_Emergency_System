@@ -1,0 +1,357 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: black;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+.app {
+  display: flex;
+  height: 100vh;
+  background: black;
+  color: white;
+}
+
+/* Sidebar */
+
+.sidebar {
+  width: 280px;
+  background: #0f0f0f;
+  border-right: 1px solid #222;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.logo {
+  color: #2563eb;
+  margin-bottom: 40px;
+}
+
+.menu {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.menu-item {
+  background: #181818;
+  padding: 14px;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.menu-item:hover {
+  background: #2563eb;
+}
+
+.active {
+  background: #2563eb;
+}
+
+.status-box {
+  background: #181818;
+  padding: 20px;
+  border-radius: 20px;
+  border: 1px solid #222;
+}
+
+.status-box p {
+  color: #999;
+  margin-top: 10px;
+}
+
+/* Main */
+
+.main {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+
+.navbar {
+  height: 80px;
+  border-bottom: 1px solid #222;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 30px;
+  background: #0f0f0f;
+}
+
+.navbar p {
+  color: #888;
+  margin-top: 5px;
+}
+
+.upload-btn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 12px 22px;
+  border-radius: 12px;
+  cursor: pointer;
+}
+
+/* Cards */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+  padding: 25px;
+}
+
+.card {
+  background: #0f0f0f;
+  border: 1px solid #222;
+  padding: 25px;
+  border-radius: 25px;
+}
+
+.card p {
+  color: #888;
+}
+
+.card h1 {
+  margin-top: 10px;
+  color: #2563eb;
+}
+
+/* Layout */
+
+.layout {
+  flex: 1;
+  display: flex;
+  gap: 25px;
+  padding: 0 25px 25px;
+}
+
+/* Chat */
+
+.chat-container {
+  flex: 2;
+  background: #0f0f0f;
+  border-radius: 30px;
+  border: 1px solid #222;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.chat-header {
+  border-bottom: 1px solid #222;
+  padding: 25px;
+  display: flex;
+  justify-content: space-between;
+}
+
+.chat-header p {
+  color: #888;
+  margin-top: 5px;
+}
+
+.online-btn {
+  background: green;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+}
+
+.quick-actions {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  border-bottom: 1px solid #222;
+}
+
+.quick-actions button {
+  background: #181818;
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  border-radius: 50px;
+  cursor: pointer;
+}
+
+.quick-actions button:hover {
+  background: #2563eb;
+}
+
+.chat-box {
+  flex: 1;
+  overflow-y: auto;
+  padding: 25px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.user-message {
+  align-self: flex-end;
+  background: #2563eb;
+  padding: 18px;
+  border-radius: 20px;
+  max-width: 70%;
+}
+
+.ai-message {
+  align-self: flex-start;
+  background: #181818;
+  padding: 18px;
+  border-radius: 20px;
+  max-width: 75%;
+  line-height: 1.7;
+  border: 1px solid #222;
+}
+
+.typing {
+  background: #181818;
+  width: fit-content;
+  padding: 14px 20px;
+  border-radius: 20px;
+  color: #888;
+}
+
+.chat-input {
+  display: flex;
+  gap: 15px;
+  padding: 20px;
+  border-top: 1px solid #222;
+}
+
+.chat-input input {
+  flex: 1;
+  background: #181818;
+  border: 1px solid #333;
+  padding: 18px;
+  border-radius: 18px;
+  color: white;
+}
+
+.chat-input button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 18px 35px;
+  border-radius: 18px;
+  cursor: pointer;
+}
+
+/* Right */
+
+.right-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+}
+
+.panel {
+  background: #0f0f0f;
+  border: 1px solid #222;
+  border-radius: 30px;
+  padding: 25px;
+}
+
+.panel h2 {
+  margin-bottom: 20px;
+}
+
+.upload-box {
+  border: 2px dashed #333;
+  padding: 40px;
+  text-align: center;
+  border-radius: 20px;
+  background: black;
+}
+
+.upload-box p {
+  color: #888;
+  margin-bottom: 20px;
+}
+
+.upload-box button {
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 14px 24px;
+  border-radius: 12px;
+}
+
+.voice-buttons {
+  display: flex;
+  gap: 15px;
+}
+
+.listen-btn {
+  flex: 1;
+  background: crimson;
+  border: none;
+  color: white;
+  padding: 18px;
+  border-radius: 18px;
+}
+
+.speak-btn {
+  flex: 1;
+  background: green;
+  border: none;
+  color: white;
+  padding: 18px;
+  border-radius: 18px;
+}
+
+.analytics-item {
+  display: flex;
+  justify-content: space-between;
+  margin: 15px 0 8px;
+}
+
+.progress {
+  width: 100%;
+  height: 10px;
+  background: #222;
+  border-radius: 20px;
+}
+
+.progress-fill {
+  height: 100%;
+  background: #2563eb;
+  border-radius: 20px;
+}
+
+.fill1 {
+  width: 85%;
+}
+
+.fill2 {
+  width: 72%;
+}
+
+.fill3 {
+  width: 94%;
+}
+
+.hospital {
+  background: black;
+  border: 1px solid #222;
+  padding: 18px;
+  border-radius: 20px;
+  margin-top: 15px;
+}
+
+.hospital p {
+  color: #888;
+  margin-top: 5px;
+}
