@@ -1,25 +1,34 @@
-from fastapi import APIRouter, UploadFile, File
-from pypdf import PdfReader
+from fastapi import APIRouter
+from fastapi import UploadFile, File
+
+import shutil
+import os
+
+from ai.llm.rag_pipeline import process_pdf
 
 router = APIRouter()
 
+UPLOAD_DIR = "rag_data/documents"
 
 @router.post("/upload-pdf")
-async def upload_pdf(file: UploadFile = File(...)):
+async def upload_pdf(
+    file: UploadFile = File(...)
+):
 
-    temp_path = f"temp_{file.filename}"
+    file_path = os.path.join(
+        UPLOAD_DIR,
+        file.filename
+    )
 
-    with open(temp_path, "wb") as f:
-        f.write(await file.read())
+    with open(file_path, "wb") as buffer:
+        shutil.copyfileobj(
+            file.file,
+            buffer
+        )
 
-    reader = PdfReader(temp_path)
-
-    text = ""
-
-    for page in reader.pages:
-        text += page.extract_text()
+    chunks = process_pdf(file_path)
 
     return {
-        "message": "PDF uploaded successfully",
-        "characters": len(text)
+        "message": "PDF processed",
+        "chunks": chunks
     }

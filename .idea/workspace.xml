@@ -4,7 +4,25 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="70ec732a-d013-4f6b-ab40-1ccad8bcfbc0" name="Changes" comment="" />
+    <list default="true" id="70ec732a-d013-4f6b-ab40-1ccad8bcfbc0" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/.env" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/ai/llm/gemini_model.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/backend/routes/analytics.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/rag_data/documents/first_aid.pdf.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/snowflake/test_connection.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_env.py" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/test_gemini.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai/llm/embeddings.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai/llm/embeddings.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai/llm/medical_chatbot.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai/llm/medical_chatbot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai/llm/rag_pipeline.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai/llm/rag_pipeline.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/ai/llm/vector_store.py" beforeDir="false" afterPath="$PROJECT_DIR$/ai/llm/vector_store.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/main.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/main.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/routes/chatbot.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/routes/chatbot.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/backend/routes/upload_pdf.py" beforeDir="false" afterPath="$PROJECT_DIR$/backend/routes/upload_pdf.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/snowflake/connection.py" beforeDir="false" afterPath="$PROJECT_DIR$/snowflake/connection.py" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/snowflake/upload_data.py" beforeDir="false" afterPath="$PROJECT_DIR$/snowflake/upload_data.py" afterDir="false" />
+    </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -17,6 +35,9 @@
       </list>
     </option>
   </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
   <component name="ProjectColorInfo">{
   &quot;associatedIndex&quot;: 1
 }</component>
@@ -25,14 +46,16 @@
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
-  <component name="PropertiesComponent">{
-  &quot;keyToString&quot;: {
-    &quot;ModuleVcsDetector.initialDetectionPerformed&quot;: &quot;true&quot;,
-    &quot;Python.postgres_db.executor&quot;: &quot;Run&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252&quot;: &quot;true&quot;
+  <component name="PropertiesComponent"><![CDATA[{
+  "keyToString": {
+    "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Python.postgres_db.executor": "Run",
+    "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
+    "RunOnceActivity.git.unshallow": "true",
+    "git-widget-placeholder": "main"
   }
-}</component>
+}]]></component>
   <component name="RecentsManager">
     <key name="MoveFile.RECENT_KEYS">
       <recent name="C:\Users\iamha\PycharmProjects\6pmNestedloops\PythonProject1\medical_emergency_platform\backend" />

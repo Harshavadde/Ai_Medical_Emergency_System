@@ -1,11 +1,11 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from pydantic import BaseModel
 
-from routes.chatbot import router as chatbot_router
+# ✅ Step 1: Create app FIRST
+app = FastAPI(title="Medical Emergency Platform")
 
-app = FastAPI()
-
-# CORS
+# ✅ Step 2: Add middleware AFTER app exists
 app.add_middleware(
     CORSMiddleware,
     allow_origins=["*"],
@@ -14,11 +14,17 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
-# Routes
-app.include_router(chatbot_router)
+# ✅ Step 3: Import routes AFTER app is created
+from ai.llm.medical_chatbot import ask_medical_question
+
+class ChatRequest(BaseModel):
+    question: str
 
 @app.get("/")
-def home():
-    return {
-        "message": "Backend Running Successfully"
-    }
+async def root():
+    return {"message": "Medical Emergency Platform Running ✅"}
+
+@app.post("/medical-chat")
+async def medical_chat(request: ChatRequest):
+    response = await ask_medical_question(request.question)
+    return {"response": response}
